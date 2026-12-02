@@ -4,7 +4,7 @@
 <!-- Add the "File Exchange" icon to the README if this repo also appears on File Exchange via the "Connect to GitHub" feature --> 
 <!-- Add the "Open in MATLAB Online" icon to the README to open a particular file on MATLAB Online --> 
 
-This repository provides four hands-on MATLAB LiveScripts and starter Simulink models, designed to teach students how to use Stateflow for embedded logic and interactive applications on the BBC micro:bit. Each exercise walks through the creation of a real-world project—from a digital dice roller to a step counter and a rock-paper-scissors game—while demonstrating key Stateflow concepts and embedded programming skills.
+This repository provides four hands-on MATLAB Live Scripts and starter Simulink models, designed to teach students how to use Stateflow for embedded logic and interactive applications on the BBC micro:bit. Each exercise walks through the creation of a real-world project—from a digital dice roller to a step counter and a rock-paper-scissors game—while demonstrating key Stateflow concepts and embedded programming skills.
 
 ## Setup 
 
@@ -28,29 +28,29 @@ Requires MATLAB release R2024b or newer
 3. Connect your BBC micro:bit to your computer via USB.
 
 ## Instructions
-1. Open the Dice, RPS, Steps, or Reaction Game ".mlx" live script to follow the step by step instructions
-2. Modify and run the models as guided in the LiveScripts.
+1. Open the "_Instructions.mlx" Live Script for the exercise to follow the step by step instructions
+2. Modify and run the models as guided in the Live Scripts.
 3. If needed, completed versions of the models exist in the Finished Models folder
 
 ## Exercises 
 
 ### Digital Dice
-**LiveScript:** Dice_HW_Instructions.mlx<br>
+**Live Script:** Dice_HW_Instructions.mlx<br>
 **Simulink Model:** Dice_HW_start_2025.slx<br>
 **Description:** Create a digital dice roller. Press a button to generate and display a random number (1–6) on the micro:bit’s LED matrix.<br> 
 
 ### Step Tracker
-**LiveScript:** Steps_HW_Instructions.mlx<br>
+**Live Script:** Steps_HW_Instructions.mlx<br>
 **Simulink Model:** Steps_HW_start_2025.slx<br>
 **Description:** Build a step counter using Stateflow and the micro:bit’s accelerometer. Detect shakes or steps and update the display. <br>
 
 ### Rock Paper Scissors
-**LiveScript:** RPS_HW_Instructions.mlx<br>
+**Live Script:** RPS_HW_Instructions.mlx<br>
 **Simulink Model:** RPS_HW_start_2025.slx<br>
 **Description:** Design a Rock Paper Scissors game. Play against the micro:bit, with random choices and outcome display.<br>
 
 ### Reaction Game
-**LiveScript:** Reaction_HW_Instructions.mlx<br>
+**Live Script:** Reaction_HW_Instructions.mlx<br>
 **Simulink Model:** Reaction_HW_start_2026.slx<br>
 **Description:** Design a two-player reaction game. Be the first to press a button once a symbol appears on the micro:bit!<br>
 
