@@ -1,10 +1,10 @@
-# Learn Stateflow with the BBC Micro:bit
+# Learn Stateflow with the BBC micro:bit
 
 [![Open in MATLAB Online](https://www.mathworks.com/images/responsive/global/open-in-matlab-online.svg)](https://matlab.mathworks.com/open/github/v1?repo=mathworks/Learn-Stateflow-with-Micro-bit)
 <!-- Add the "File Exchange" icon to the README if this repo also appears on File Exchange via the "Connect to GitHub" feature --> 
 <!-- Add the "Open in MATLAB Online" icon to the README to open a particular file on MATLAB Online --> 
 
-This repository provides four hands-on MATLAB Live Scripts and starter Simulink models, designed to teach students how to use Stateflow for embedded logic and interactive applications on the BBC micro:bit. Each exercise walks through the creation of a real-world project—from a digital dice roller to a step counter and a rock-paper-scissors game—while demonstrating key Stateflow concepts and embedded programming skills.
+This repository provides hands-on MATLAB Live Script tutorials and starter Simulink models, designed to teach students how to use Stateflow for embedded logic and interactive applications on the BBC micro:bit. Each exercise walks through the creation of a real-world project—from a digital dice roller to a step counter to playable mini games—while demonstrating key Stateflow concepts and embedded programming skills.
 
 ## Setup 
 
